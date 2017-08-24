@@ -1,8 +1,8 @@
 - [Naming](#naming)
 - [Ordering](#ordering)
+- [Readability](#readability)
 - [Maintainability](#maintainability)
 - [Layout](#layout)
-- [Readability](#readability)
 
 # Naming
 - Types and namespaces: UpperCamelCase
@@ -52,6 +52,21 @@
 1. readonly
 2. non-readonly
 
+# Readability
+- Do not prefix calls with base unless a local implementation exists.
+- Query expression clauses must either all be on one line or each on separate lines.
+- Query clause must begin on a new line if the previous clause spans multiple lines.
+- Query clauses spanning multiple lines must begin on a new line.
+- Code must not contain multiple statements on one line.
+- Block statements must not contain comments between the header and opening curly bracket.
+- Opening parentheses should be on the declaration line.
+- Closing parentheses should be on same line as last parameter.
+- Comma must be on same line as previous parameter.
+- Parameters must either all be on the same line or all on a new line.
+- A single parameter must not span multiple lines.
+- Use string.Empty for empty strings, not "".
+- Do not use regions.
+
 # Maintainability
 - Don't use unnecessary parentheses.
 - Explicitly define access modifier for all elements.
@@ -77,18 +92,3 @@
 - A single line comment must be preceded by a blank line, unless it is the first item in its scope.
 - Elements must be separated by a blank line.
 - Code must not have blank lines at the beginning or end of the file.
-
-# Readability
-- Do not prefix calls with base unless a local implementation exists.
-- Query expression clauses must either all be on one line or each on separate lines.
-- Query clause must begin on a new line if the previous clause spans multiple lines.
-- Query clauses spanning multiple lines must begin on a new line.
-- Code must not contain multiple statements on one line.
-- Block statements must not contain comments between the header and opening curly bracket.
-- Opening parentheses should be on the declaration line.
-- Closing parentheses should be on same line as last parameter.
-- Comma must be on same line as previous parameter.
-- Parameters must either all be on the same line or all on a new line.
-- A single parameter must not span multiple lines.
-- Use string.Empty for empty strings, not "".
-- Do not use regions.
