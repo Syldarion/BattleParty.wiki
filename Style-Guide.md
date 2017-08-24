@@ -71,7 +71,7 @@
 - Don't use unnecessary parentheses.
 - Explicitly define access modifier for all elements.
 - All fields should be private. Properties should be used to give public access.
-- Files can only contain one class.
+- Files can only contain one class (except event-related classes).
 - Files can only contain one namespace.
 - Explicitly declare precedence on arithmetic expressions.
 - Explicitly declare precedence on conditional expressions.
